@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/tj_processos-mcp",
+  "title": "Processos TJ (Tribunal de Justiça)",
+  "description": "Looks up cases in the state Court of Justice by CPF, CNPJ, party name, case number, instance, and st",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/tj_processos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_tj_processos"
+    }
+  ]
+}
